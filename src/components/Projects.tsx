@@ -62,7 +62,7 @@ export default function Projects(): JSX.Element {
           <p className="mt-3 text-slate-500 text-lg">Des cas concrets, des résultats mesurables.</p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           <ProjectCard
             tag="Automatisation métier"
             title="Paysagiste francilien"
@@ -78,6 +78,14 @@ export default function Projects(): JSX.Element {
             solution="SaaS de planification et d'optimisation de tournées. Sélection des biens, créneaux automatiques, confirmations envoyées, route optimisée."
             stack={['Lovable', 'Supabase', 'TanStack']}
             result="Prototype fonctionnel · En cours de développement"
+          />
+          <ProjectCard
+            tag="Automatisation IA"
+            title="Veille Techno — Second Cerveau"
+            problem="Rester à jour sur l'IA sans y passer 10h/semaine — podcasts, articles, tendances — c'est un job à plein temps."
+            solution="Pipeline automatisé : scraping RSS → transcription Whisper → filtrage LLM → rapport PDF hebdomadaire. Une API RAG déployée sur Cloud Run pour interroger toute la base de connaissances."
+            stack={['Python', 'Whisper', 'OpenAI', 'ChromaDB', 'Cloud Run']}
+            result="Veille hebdomadaire automatisée · API en production"
           />
         </div>
       </div>
