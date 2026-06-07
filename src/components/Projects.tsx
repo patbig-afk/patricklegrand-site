@@ -85,7 +85,7 @@ export default function Projects(): JSX.Element {
             problem="Rester à jour sur l'IA sans y passer 10h/semaine — podcasts, articles, tendances — c'est un job à plein temps."
             solution="Pipeline automatisé : scraping RSS → transcription Whisper → filtrage LLM → rapport PDF hebdomadaire. Une API RAG déployée sur Cloud Run pour interroger toute la base de connaissances."
             stack={['Python', 'Whisper', 'OpenAI', 'ChromaDB', 'Cloud Run']}
-            result="Veille hebdomadaire automatisée · API en production"
+            result="Veille hebdomadaire automatisée · Pipeline complet en local"
           />
         </div>
       </div>
